@@ -1,0 +1,6 @@
+{
+  "name": "AI Pose Mission Game",
+  "description": "An interactive cyberpunk-themed AI pose detection game using your webcam. Complete upper body pose missions like raising hands, spreading arms, or standing at attention within 10 seconds and hold it to clear!",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
